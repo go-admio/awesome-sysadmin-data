@@ -1,0 +1,11 @@
+name: GoAdmio
+website_url: https://www.goadmio.com/
+description: Free Linux web hosting control panel for websites, email, DNS, databases and SSL.
+licenses:
+  - GPL-3.0
+platforms:
+  - PHP
+  - Shell
+tags:
+  - Control Panels
+source_code_url: https://github.com/go-admio/go-admio
